@@ -121,12 +121,6 @@ mix run bench/codec_bench.exs
 mix run bench/throughput_bench.exs
 ```
 
-## Note on `modcheck` Dependency
-
-`mix.exs` currently fetches `modcheck` directly from
-[`UntangleDev/modcheck`](https://github.com/UntangleDev/modcheck) (`branch: "main"`).
-Once `modcheck` is published to Hex, this can switch to `{:modcheck, "~> 0.1.0"}`.
-
 ## License
 
 MIT License — see [LICENSE](LICENSE).
