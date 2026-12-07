@@ -1,5 +1,10 @@
 # Bacs18
 
+[![Hex.pm](https://img.shields.io/hexpm/v/bacs18.svg)](https://hex.pm/packages/bacs18)
+[![Hex Docs](https://img.shields.io/badge/hex-docs-lightgreen.svg)](https://hexdocs.pm/bacs18/)
+[![Total Downloads](https://img.shields.io/hexpm/dt/bacs18.svg)](https://hex.pm/packages/bacs18)
+[![License](https://img.shields.io/hexpm/l/bacs18.svg)](https://github.com/UntangleDev/bacs18_ex/blob/main/LICENSE)
+
 UK **Bacs Standard 18 (STD18)** fixed-width binary parser, validator, and generator
 in Elixir — tailored for **VCT dividend payouts (`Z5`)**, **interest runs (`Z4`)**,
 and **share redemptions / buybacks (`99`)**, with pre-flight UK sort code / account
@@ -31,6 +36,18 @@ number modulus checking powered by [`Modcheck`](https://github.com/UntangleDev/m
   `+`/`-` signs), explicit overflow errors (never silently truncates), optional
   UTF-8 → Bacs charset sanitisation (`Bacs18.Charset.sanitise/2`), and bounded
   error value previews.
+
+## Installation
+
+Add `bacs18` to your list of dependencies in `mix.exs`:
+
+```elixir
+def deps do
+  [
+    {:bacs18, "~> 0.1.0"}
+  ]
+end
+```
 
 ## Usage
 
