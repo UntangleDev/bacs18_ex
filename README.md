@@ -112,6 +112,15 @@ end)
 | `0C` | `:auddis_cancel` | `:auddis` | AUDDIS Cancellation Instruction |
 | `0S` | `:auddis_convert` | `:auddis` | AUDDIS Conversion Instruction |
 
+## Benchmarks
+
+Run the [Benchee](https://hexdocs.pm/benchee) microbenchmarks (single-call latency & memory allocation) and 10,000-record throughput benchmarks:
+
+```bash
+mix run bench/codec_bench.exs
+mix run bench/throughput_bench.exs
+```
+
 ## Note on `modcheck` Dependency
 
 `mix.exs` currently fetches `modcheck` directly from
