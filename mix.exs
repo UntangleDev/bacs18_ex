@@ -2,7 +2,7 @@ defmodule Bacs18.MixProject do
   use Mix.Project
 
   @version "0.1.0"
-  @source_url "https://github.com/UntangleDev/bacs18"
+  @source_url "https://github.com/UntangleDev/bacs18_ex"
 
   def project do
     [
