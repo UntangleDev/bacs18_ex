@@ -114,10 +114,9 @@ end)
 
 ## Note on `modcheck` Dependency
 
-`mix.exs` currently points `{:modcheck, path: "../modcheck"}` to the sibling
-checkout because `UntangleDev/modcheck` uses Git's SHA-256 object format and
-Mix's built-in Git SCM currently initializes a SHA-1 repository before fetching. Once
-`modcheck` is published to Hex, this can switch to `{:modcheck, "~> 0.1.0"}`.
+`mix.exs` currently fetches `modcheck` directly from
+[`UntangleDev/modcheck`](https://github.com/UntangleDev/modcheck) (`branch: "main"`).
+Once `modcheck` is published to Hex, this can switch to `{:modcheck, "~> 0.1.0"}`.
 
 ## License
 

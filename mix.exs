@@ -29,9 +29,8 @@ defmodule Bacs18.MixProject do
 
   defp deps do
     [
-      # Uses local sibling path because UntangleDev/modcheck is a SHA-256 Git repo
-      # and Mix.SCM.Git initializes a SHA-1 client before fetching.
-      {:modcheck, path: "../modcheck"},
+      # Switch to {:modcheck, "~> 0.1.0"} once published to Hex.
+      {:modcheck, github: "UntangleDev/modcheck", branch: "main"},
       {:ex_doc, "~> 0.34", only: :dev, runtime: false},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
